@@ -10,13 +10,15 @@
 | `깃허브업로드/index.html` | 기존 사이트 메뉴(허브)에 "🏫 수업용" 카드를 추가한 패치본 |
 | `깃허브업로드/play/index.html` | 수업 프로그램 (허브 카드가 `./play/`로 연결) |
 
-## GitHub Pages 올리기
-`kimju1416/squat-coach` 저장소에 `깃허브업로드` 폴더 내용을 그대로 올립니다.
-- `index.html` → 기존 파일 덮어쓰기 (맨 위에 수업용 카드가 생김)
-- `play/index.html` → 새 폴더
-- 결과 주소: `https://kimju1416.github.io/squat-coach/play/`
+## 강사 배포 주소 (GitHub Pages)
+**https://hpschoolhj-hub.github.io/play-class/** — 크롬/엣지에서 열기만 하면 됩니다 (설치 없음).
+- 저장소: `hpschoolhj-hub/play-class` (2026-12-07 생성, GitHub 계정 hpschoolhj@gmail.com)
+- 수정본 반영: `index.html`을 고친 뒤 `_pages` 폴더에 복사하고 커밋·푸시하면 1~2분 뒤 주소에 반영됩니다.
+  (또는 GitHub 웹에서 `Add file → Upload files`로 `index.html` 덮어쓰기)
 
-허브를 바꾸고 싶지 않으면 `play/index.html`만 올려도 됩니다.
+### (참고) 기존 squat-coach 사이트에 붙이기
+`kimju1416/squat-coach` 저장소에 `깃허브업로드` 폴더 내용을 올리면 `https://kimju1416.github.io/squat-coach/play/`로도 열립니다.
+- `index.html` → 기존 파일 덮어쓰기 (맨 위에 수업용 카드가 생김), `play/index.html` → 새 폴더
 
 ## 수업 흐름
 1. **설정 화면**: 학생 이름 입력(또는 1번~N번 채우기) → 동작 선택 → 바퀴 수·목표 횟수·제한 시간 → 음악 선택 → `📷 카메라 켜서 확인`으로 전신이 보이는지 확인 → `▶ 수업 시작!`
